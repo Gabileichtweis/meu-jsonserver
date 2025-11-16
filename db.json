@@ -1,0 +1,23 @@
+{
+  "photos": [
+    { "id": 1,  "albumId": 1, "title": "Foto 1",  "url": "https://picsum.photos/id/101/500/500" },
+    { "id": 2,  "albumId": 1, "title": "Foto 2",  "url": "https://picsum.photos/id/102/500/500" },
+    { "id": 3,  "albumId": 1, "title": "Foto 3",  "url": "https://picsum.photos/id/103/500/500" },
+    { "id": 4,  "albumId": 1, "title": "Foto 4",  "url": "https://picsum.photos/id/104/500/500" },
+
+    { "id": 5,  "albumId": 2, "title": "Foto 5",  "url": "https://picsum.photos/id/105/500/500" },
+    { "id": 6,  "albumId": 2, "title": "Foto 6",  "url": "https://picsum.photos/id/106/500/500" },
+    { "id": 7,  "albumId": 2, "title": "Foto 7",  "url": "https://picsum.photos/id/107/500/500" },
+    { "id": 8,  "albumId": 2, "title": "Foto 8",  "url": "https://picsum.photos/id/108/500/500" },
+
+    { "id": 9,  "albumId": 3, "title": "Foto 9",  "url": "https://picsum.photos/id/109/500/500" },
+    { "id": 10, "albumId": 3, "title": "Foto 10", "url": "https://picsum.photos/id/110/500/500" },
+    { "id": 11, "albumId": 3, "title": "Foto 11", "url": "https://picsum.photos/id/111/500/500" },
+    { "id": 12, "albumId": 3, "title": "Foto 12", "url": "https://picsum.photos/id/112/500/500" },
+
+    { "id": 13, "albumId": 4, "title": "Foto 13", "url": "https://picsum.photos/id/113/500/500" },
+    { "id": 14, "albumId": 4, "title": "Foto 14", "url": "https://picsum.photos/id/114/500/500" },
+    { "id": 15, "albumId": 4, "title": "Foto 15", "url": "https://picsum.photos/id/115/500/500" },
+    { "id": 16, "albumId": 4, "title": "Foto 16", "url": "https://picsum.photos/id/116/500/500" }
+  ]
+}
